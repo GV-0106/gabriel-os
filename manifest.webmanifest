@@ -1,0 +1,1 @@
+{"name":"Gabriel OS","short_name":"Gabriel OS","id":"./","start_url":"./","scope":"./","display":"standalone","lang":"es","background_color":"#050b16","theme_color":"#050b16","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
